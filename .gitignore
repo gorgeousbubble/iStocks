@@ -216,3 +216,63 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------------------
+# Swift / Xcode / SPM (iStocks)
+# ---------------------------------------------------------------------------
+
+## Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+## Xcode
+# Build generated
+DerivedData/
+build/
+
+# Various settings
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Xcode 8+
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+## CocoaPods (若后续引入)
+Pods/
+
+## Carthage (若后续引入)
+Carthage/Build/
+
+## fastlane (若后续引入)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+## macOS
+.DS_Store
+
+## Accio / Mint 等依赖管理缓存
+.accio/
+
+## API Key / 密钥（切勿提交；正式版通过 Keychain 或本地未跟踪配置注入）
+Secrets.xcconfig
+*.apikey
+APIKeys.plist
